@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+
+    max-width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap;
+        flex-direction: row; */
+    gap: 20px;
+}
+
+@media (max-width: 576px) {
+    .container{
+    grid-template-columns: repeat(1, 1fr);
+}}
+
+@media (max-width: 576px) and (min-width: 992px) {
+    .container{
+    grid-template-columns: repeat(2, 1fr);
+}}
+
+@media (min-width: 993px) {
+    .container{
+    grid-template-columns: repeat(3, 1fr);
+}}
+
+.card1,
+.card2,
+.card3,
+.card4,
+.card5,
+.card6 {
+    border: 2px solid black;
+    border-radius: 5px;
+    gap: 20px;
+    padding: 20px;
+    height: 100%;
+    box-shadow: 2px 2px 10px black;
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover,
+.card4:hover,
+.card5:hover,
+.card6:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+button {
+    background-color: dodgerblue;
+    color: white;
+    border-radius: 10px;
+    width: 100px;
+    height: 20px;
+    text-align: center;
+    border: none;
+}
